@@ -1,44 +1,101 @@
-# Pambala Shiva — Interactive 3D Developer Portfolio
+# 🚀 Shiva Pambala | Interactive 3D Developer Portfolio
 
-A responsive React + Vite portfolio based on the uploaded resume. The visual direction is a premium dark interface with CSS 3D transforms, orbit rings, floating technology chips, responsive project cards and subtle motion.
+Welcome to my personal portfolio! This project showcases my skills, projects, experience, and passion for building modern, interactive web applications through an immersive 3D experience.
 
-## Run locally
+## 🌐 Live Demo
 
-1. Install Node.js (LTS).
-2. Extract this ZIP.
-3. Open the extracted folder in VS Code.
-4. Open a terminal in this folder and run:
+🔗 **Portfolio:** Add your deployed portfolio URL here.
+
+## 👨‍💻 About Me
+
+Hi, I'm **Shiva Pambala**, an aspiring Java Full Stack Developer passionate about developing scalable, responsive, and user-friendly web applications.
+
+I enjoy exploring modern technologies, solving real-world problems, and creating interactive digital experiences.
+
+## ✨ Features
+
+- 🎨 Modern and interactive 3D user interface
+- 🌌 Attractive animations and visual effects
+- 📱 Responsive design for desktop, tablet, and mobile
+- 👨‍💻 Personal introduction and professional profile
+- 🛠️ Technical skills showcase
+- 📂 Projects and portfolio gallery
+- 📧 Contact section with email integration
+- 🔗 GitHub and LinkedIn profile links
+- ⚡ Smooth navigation and user interactions
+
+## 🛠️ Technologies Used
+
+- **Frontend:** React.js, JavaScript
+- **Styling:** HTML5, CSS3
+- **3D Graphics:** Three.js / React Three Fiber (if used in this project)
+- **Tools:** Git, GitHub, VS Code
+- **Deployment:** Add your hosting platform
+
+## 📂 Project Structure
+
+```text
+shiva_interactive_3d_portfolio/
+│
+├── public/
+├── src/
+│   ├── assets/
+│   ├── components/
+│   ├── sections/
+│   ├── styles/
+│   └── App.jsx
+│
+├── package.json
+└── README.md
+```
+
+*Note: The structure above is illustrative; adjust it to match your actual project.*
+
+## 🚀 Getting Started
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/shivapambala/shiva-java-fullstack-portfolio.git
+```
+
+### 2. Navigate to the Project Directory
+
+```bash
+cd shiva_interactive_3d_portfolio
+```
+
+### 3. Install Dependencies
 
 ```bash
 npm install
+```
+
+### 4. Start the Development Server
+
+```bash
 npm run dev
 ```
 
-5. Open the local URL printed by Vite (usually http://localhost:5173).
+Open the local URL displayed in your terminal.
 
-## Before publishing
+## 📬 Contact Me
 
-- Add your PDF resume to `public/Pambala_Shiva_Java_Full_Stack_Developer.pdf` (create the `public` folder if needed). The download button is already configured for this filename.
-- Replace each project GitHub profile URL in `src/main.jsx` with the exact repository URL for that project.
-- Add real project screenshots and live demo URLs when available.
-- Verify the phone number, email, education, dates and project details before publishing.
+- **Name:** Shiva Pambala
+- **GitHub:** https://github.com/shivapambala
+- **LinkedIn:** https://www.linkedin.com/in/shivapambala3
+- **Email:** shivapambala3@gmail.com
 
-## Build for deployment
+## 🎯 Future Improvements
 
-```bash
-npm run build
-```
+- Add more interactive 3D elements
+- Improve animations and transitions
+- Add new full-stack projects
+- Optimize performance and accessibility
+- Deploy the portfolio with a custom domain
 
-The production site is generated in the `dist` folder. Deploy the project to Vercel, Netlify or another static hosting provider.
+---
 
-## Resume content used
+⭐ If you like my portfolio, feel free to explore my repositories and connect with me!
 
-- Professional title and summary
-- Technical skills
-- Amdox Technologies internship / TaskFlow
-- MedSync AI-powered hospital management system
-- ShopEase full-stack e-commerce application
-- Education and certifications
-- Contact and profile links
-
-No unverified performance metrics or fabricated project outcomes have been added.
+**Built with passion by Shiva Pambala.**
